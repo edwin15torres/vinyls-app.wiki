@@ -1,3 +1,3 @@
-## Reunion Lunes 24 de Octubre
+## Reunion Lunes 07 de Noviembre
 
-Para ver la grabación de la primera reunion haga clic [Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/y_lozada_uniandes_edu_co/EQuyi4ZhREJKlL0-5jgfNQoBoirCkZg2l3o4ZW0sya8PkQ?e=LCaOQB)
+Para ver la grabación de la primera reunion haga clic [Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/y_lozada_uniandes_edu_co/EWSWlCIRd1hPqyOKtUGRT7QBE8jV1bkK3G6ReyLpegXD0Q?e=9SRVUF)
