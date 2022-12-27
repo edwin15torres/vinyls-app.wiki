@@ -18,8 +18,8 @@
 
 #### Backlog
    * [Historias de Usuario](Historias_de_usuario)
-   * [Listado de Historias](https://github.com/users/ylozadaga/projects/5/views/1)
-   * [Listado de tareas](https://github.com/users/ylozadaga/projects/5/views/2) 
+   * [Listado de Historias](https://github.com/users/edwin15torres/projects/9/views/1)
+   * [Listado de tareas](https://github.com/users/edwin15torres/projects/9/views/5?layout=board) 
 -----------------
 #### SPRINT 1
    * [Primera reunión](Primera-Reunion-Sprint-1) 
