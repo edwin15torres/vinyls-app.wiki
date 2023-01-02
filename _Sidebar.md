@@ -15,12 +15,17 @@ INCEPTION
    * [Primera reunión](Primera-Reunion-de-equipo) 
    * [segunda reunión](Segunda-Reunion-de-equipo)
 SPRINT 1
+
    * [Primera reunión](Primera-Reunion-Sprint-1) 
    * [Segunda reunión](Segunda-Reunion-Sprint-1)
+
 SPRINT 2
+
    * [Primera reunión](Primera-Reunion-Sprint-2) 
    * [Segunda reunión](Segunda-Reunion-Sprint-2)
+
 SPRINT 3
+
    * [Primera reunión](Primera-Reunion-Sprint-3) 
    * [Segunda reunión](Segunda-Reunion-Sprint-3)
 -----------------
