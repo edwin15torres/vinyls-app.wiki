@@ -14,6 +14,7 @@
    * [Primera reunión](Primera-Reunion-de-equipo) 
    * [segunda reunión](Segunda-Reunion-de-equipo)
    * [Diseño arquitectónico](Arquitectura)
+   * [Estrategia de pruebas](Estrategia_de_pruebas)
 
 #### Backlog
    * [Historias de Usuario](Historias_de_usuario)
@@ -24,7 +25,6 @@
    * [Primera reunión](Primera-Reunion-Sprint-1) 
    * [Segunda reunión](Segunda-Reunion-Sprint-1)
    * [Retrospectiva](Retrospectiva-Sprint-Inception)
-   * [Estrategia de pruebas](Estrategia_de_pruebas)
 -----------------
 #### SPRINT 2
    * [Primera reunión](Primera-Reunion-Sprint-2) 
@@ -32,7 +32,6 @@
    * [Retrospectiva](Retrospectiva-Sprint-1)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
-   * [Estrategia de pruebas](Estrategia_de_pruebas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
 -----------------
 #### SPRINT 3
@@ -41,7 +40,6 @@
    * [Retrospectiva](Retrospectiva-Sprint-2)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
-   * [Estrategia de pruebas](Estrategia_de_pruebas)
    * [Accesibilidad y buenas prácticas](Accesibilidad_y_buenas_prácticas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
    * [Resultados pruebas de accesibilidad App Sprint v2.0](Pruebas_accesibilidad_v2.0)
