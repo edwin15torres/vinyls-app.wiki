@@ -13,7 +13,6 @@
 #### INCEPTION
    * [Primera reunión](Primera-Reunion-de-equipo) 
    * [segunda reunión](Segunda-Reunion-de-equipo)
-   * [Retrospectiva](Retrospectiva-Sprint-Inception)
    * [Diseño arquitectónico](Arquitectura)
 
 #### Backlog
