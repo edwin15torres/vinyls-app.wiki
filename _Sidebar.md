@@ -9,6 +9,11 @@
 -----------------
 #### PROTOTIPO DIGITAL
    * [Diseño de UX/UI](Prototipo-Figma) 
+
+#### CEREMONIAS
+INCEPTION
+   * [Primera reunión](Primera-Reunion-de-equipo) 
+   * [segunda reunión](Segunda-Reunion-de-equipo)
 -----------------
 #### INCEPTION
    * [Primera reunión](Primera-Reunion-de-equipo) 
