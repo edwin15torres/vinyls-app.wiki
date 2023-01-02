@@ -33,6 +33,7 @@
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
+   * [Resultados pruebas de accesibilidad App Sprint v2.0](Pruebas_accesibilidad_v2.0)
 -----------------
 #### SPRINT 3
    * [Primera reunión](Primera-Reunion-Sprint-3) 
@@ -42,7 +43,6 @@
    * [Micro optimizadores](Micro-optimizadores)
    * [Accesibilidad y buenas prácticas](Accesibilidad_y_buenas_prácticas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
-   * [Resultados pruebas de accesibilidad App Sprint v2.0](Pruebas_accesibilidad_v2.0)
    * [Resultados pruebas de accesibilidad App Sprint v3.0](Pruebas_accesibilidad_v3.0)
 
 
