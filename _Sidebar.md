@@ -14,7 +14,7 @@
    * [Primera reunión](Primera-Reunion-de-equipo) 
    * [segunda reunión](Segunda-Reunion-de-equipo)
    * [Retrospectiva](Retrospectiva-Sprint-Inception)
-
+   * [Diseño arquitectónico](Arquitectura)
 
 #### Backlog
    * [Historias de Usuario](Historias_de_usuario)
@@ -25,7 +25,6 @@
    * [Primera reunión](Primera-Reunion-Sprint-1) 
    * [Segunda reunión](Segunda-Reunion-Sprint-1)
    * [Retrospectiva](Retrospectiva-Sprint-Inception)
-   * [Diseño arquitectónico](Arquitectura)
    * [Estrategia de pruebas](Estrategia_de_pruebas)
 -----------------
 #### SPRINT 2
@@ -34,7 +33,6 @@
    * [Retrospectiva](Retrospectiva-Sprint-1)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
-   * [Diseño arquitectónico](Arquitectura)
    * [Estrategia de pruebas](Estrategia_de_pruebas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
 -----------------
@@ -44,7 +42,6 @@
    * [Retrospectiva](Retrospectiva-Sprint-2)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
-   * [Diseño arquitectónico](Arquitectura)
    * [Estrategia de pruebas](Estrategia_de_pruebas)
    * [Accesibilidad y buenas prácticas](Accesibilidad_y_buenas_prácticas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
